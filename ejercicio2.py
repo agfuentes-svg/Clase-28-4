@@ -14,7 +14,7 @@ while ciclo:
     5-)Salir
     6-)Anular compra
     ''')
-    op = int(input("Seleccione: "))
+    op = int(input("Seleccione:"))
     if op != 5:
         cantidad = int(input("Seleccione cantidad: "))
     match op:

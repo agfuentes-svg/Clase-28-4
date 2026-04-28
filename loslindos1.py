@@ -1,4 +1,3 @@
-#Ejemplo de rubrica
 descuento = 0
 subtotal = 0
 print('''
@@ -33,5 +32,9 @@ else:
                 descuento = subtotal * 0.05
             else:
                 descuento = subtotal * 0.03
-            print(f"Su descuento es de {descuento}")
-        print(f"Total a pagar: ${subtotal - descuento}")
+        print(f"Sub Total: {subtotal}")
+        print(f"Descuento: {descuento}")
+        iva= (subtotal-descuento*0.19)
+        print(f"IVA: {iva}")
+        print(f"Total {subtotal-descuento+iva}")
+            
